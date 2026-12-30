@@ -1,0 +1,188 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Chocolate Truffle Cake",
+      "category": "Cakes",
+      "price": 650,
+      "stock": 8,
+      "description": "A rich chocolate cake with smooth truffle cream and chocolate shavings.",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "2",
+      "name": "Red Velvet Cake",
+      "category": "Cakes",
+      "price": 720,
+      "stock": 6,
+      "description": "Soft red velvet sponge layered with creamy vanilla frosting.",
+      "image": "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "3",
+      "name": "Black Forest Cake",
+      "category": "Cakes",
+      "price": 680,
+      "stock": 5,
+      "description": "Chocolate sponge, cherries and whipped cream in a classic combination.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "4",
+      "name": "Vanilla Cupcake",
+      "category": "Cupcakes",
+      "price": 120,
+      "stock": 15,
+      "description": "A soft vanilla cupcake topped with light buttercream.",
+      "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "5",
+      "name": "Strawberry Cupcake",
+      "category": "Cupcakes",
+      "price": 140,
+      "stock": 12,
+      "description": "Fresh strawberry cupcake with pink berry frosting.",
+      "image": "https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "6",
+      "name": "Chocolate Brownie",
+      "category": "Brownies",
+      "price": 180,
+      "stock": 10,
+      "description": "Fudgy chocolate brownie with a crisp top and soft center.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "7",
+      "name": "Walnut Brownie",
+      "category": "Brownies",
+      "price": 200,
+      "stock": 8,
+      "description": "A rich chocolate brownie baked with crunchy walnut pieces.",
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "8",
+      "name": "Chocolate Donut",
+      "category": "Donuts",
+      "price": 150,
+      "stock": 18,
+      "description": "A fluffy ring donut covered with smooth chocolate glaze.",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "9",
+      "name": "Glazed Donut",
+      "category": "Donuts",
+      "price": 130,
+      "stock": 20,
+      "description": "Classic soft donut finished with shiny sugar glaze.",
+      "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "10",
+      "name": "Butter Cookies",
+      "category": "Cookies",
+      "price": 220,
+      "stock": 25,
+      "description": "Golden buttery cookies that melt in the mouth.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "11",
+      "name": "Chocolate Chip Cookies",
+      "category": "Cookies",
+      "price": 250,
+      "stock": 22,
+      "description": "Crunchy cookies loaded with generous chocolate chips.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "12",
+      "name": "Butter Croissant",
+      "category": "Croissants",
+      "price": 160,
+      "stock": 14,
+      "description": "Flaky buttery croissant baked until golden and crisp.",
+      "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "Demo Customer",
+      "products": [
+        "Chocolate Chip Cookies x 1"
+      ],
+      "totalAmount": 250,
+      "status": "Confirmed",
+      "id": "hRNt_z8JWV4"
+    },
+    {
+      "customerName": "brin",
+      "customerEmail": "b@gmail.com",
+      "items": [
+        {
+          "id": "11",
+          "name": "Chocolate Chip Cookies",
+          "category": "Cookies",
+          "price": 250,
+          "stock": 22,
+          "description": "Crunchy cookies loaded with generous chocolate chips.",
+          "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80",
+          "quantity": 1
+        }
+      ],
+      "total": 250,
+      "status": "Pending",
+      "date": "12/29/2026",
+      "id": "wUrTR6yYvhc"
+    },
+    {
+      "customerName": "brin",
+      "customerEmail": "b@gmail.com",
+      "phone": "9870456321",
+      "deliveryAddress": "!/140,street,city.",
+      "city": "erode",
+      "pincode": "638112",
+      "deliveryDate": "2026-12-31",
+      "deliveryTime": "12 PM - 3 PM",
+      "deliveryInstructions": "",
+      "items": [
+        {
+          "id": "4",
+          "name": "Vanilla Cupcake",
+          "category": "Cupcakes",
+          "price": 120,
+          "stock": 15,
+          "description": "A soft vanilla cupcake topped with light buttercream.",
+          "image": "https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=800&q=80",
+          "quantity": 1
+        }
+      ],
+      "total": 120,
+      "status": "Pending",
+      "deliveryStatus": "Order Placed",
+      "date": "12/29/2026",
+      "id": "i9p9vaMgZ7M"
+    }
+  ],
+  "customers": [
+    {
+      "name": "Brindha",
+      "email": "brin@gmail.com",
+      "password": "123456",
+      "role": "customer",
+      "id": "V39DXhqFSpQ"
+    },
+    {
+      "name": "brin",
+      "email": "b@gmail.com",
+      "password": "123456",
+      "role": "customer",
+      "id": "y7desmIVYu0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
